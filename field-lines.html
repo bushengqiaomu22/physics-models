@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>磁感线3D交互模型 · 20.1 磁现象 磁场</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:"Microsoft YaHei",sans-serif;background:#101418;color:#fff;overflow:hidden}
@@ -11,7 +11,7 @@ button.on{background:#ff7a1a;border-color:#ff7a1a}
 #hint{margin-left:auto;color:#b8c6d6;font-size:14px}
 #info{position:fixed;left:16px;bottom:14px;background:rgba(10,14,20,.82);border:1px solid #33465c;border-radius:10px;padding:10px 14px;font-size:14px;line-height:1.7;color:#dbe7f3;z-index:5}
 canvas{display:block}
-</style></head><body>
+canvas{touch-action:none!important}html,body{touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none}</style></head><body>
 <div id="bar"><b>磁感线 3D 交互模型</b><span class="tag">20.1 磁现象 磁场</span>
 <button id="bLines">磁感线</button><button id="bCompass">小磁针</button>
 <button id="bFilings">铁屑</button>
